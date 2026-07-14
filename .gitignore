@@ -1,0 +1,11 @@
+cat > .gitignore << EOF
+.venv/
+__pycache__/
+input_json/
+output_postgresql/
+*.pyc
+.env
+logs/
+EOF
+*.sql
+*.json
